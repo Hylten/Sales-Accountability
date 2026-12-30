@@ -2,3 +2,13 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hylten.github.io/Sales-Accountability/sitemap.xml
+
+# AI search crawlers (Perplexity/Meta AEO)
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
